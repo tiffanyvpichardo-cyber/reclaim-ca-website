@@ -50,8 +50,10 @@
   .brand b{font-family:var(--serif);font-weight:400;font-size:21px;color:var(--navy-deep);}
   .brand b span{color:var(--gold);}
   .nav-links{display:flex;align-items:center;gap:28px;}
-  .nav-links a{text-decoration:none;font-size:15px;color:var(--ink);font-weight:500;}
-  .nav-links a:hover{color:var(--gold);}
+  .nav-links a:not(.btn){text-decoration:none;font-size:15px;color:var(--ink);font-weight:500;}
+  .nav-links a:not(.btn):hover{color:var(--gold);}
+  /* CTA label must stay dark on the gold pill in every state */
+  .nav-links a.btn-primary,.nav-links a.btn-primary:hover,.nav-links a.btn-primary:focus,.nav-links a.btn-primary:active{color:#2A2010;}
   .nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:8px 10px;cursor:pointer;font-size:15px;}
 
   /* ---------- Hero ---------- */
@@ -376,7 +378,7 @@
       </div>
       <div class="foot-contact">
         <span class="lbl">Get in touch</span>
-        <a href="mailto:hello@reclaimca.com">hello@reclaimca.com</a>
+        <a href="mailto:tiffany@reclaimca.com">tiffany@reclaimca.com</a>
       </div>
     </div>
     <div class="disclaimer">
@@ -423,7 +425,7 @@
       })
       .catch(function(){
         status.className = 'form-status err';
-        status.textContent = "Something went wrong sending that. Please email hello@reclaimca.com and we'll take it from there.";
+        status.textContent = "Something went wrong sending that. Please email tiffany@reclaimca.com and we'll take it from there.";
         btn.disabled = false; btn.textContent = 'Start my claim';
       });
   });
